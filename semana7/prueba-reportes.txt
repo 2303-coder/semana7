@@ -1,0 +1,7 @@
+POST /reportes:
+Permite registrar un nuevo reporte enviando los datos al servidor. Si la solicitud 
+es exitosa, el reporte queda almacenado.
+
+GET /reportes:
+Permite consultar todos los reportes registrados. Al realizar la consulta, 
+se muestra el reporte previamente creado, confirmando que fue guardado correctamente.

@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Deterioro en las canchas de futbol de la comunidad"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Salud",
+  "descripcion": "Acumulación de aguas estancadas que favorecen la proliferacion de mosquitos"
+}
